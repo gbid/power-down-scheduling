@@ -1,0 +1,16 @@
+name = "pltr"
+version = "0.1.0"
+defaultTargets = ["PLTR"]
+
+[[require]]
+name = "PlanarMaxFlow"
+git = "https://github.com/RBarish-UTokyo/PlanarMaxFlow-WordRAM-Lean4.git"
+rev = "a1e6317d379477a08425be578ab9c0f855143afb"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.1"
+
+[[lean_lib]]
+name = "PLTR"
