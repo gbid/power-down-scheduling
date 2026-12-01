@@ -8,7 +8,7 @@ A job has a release time, deadline, and integer processing requirement. It can p
 
 ## Online equivalence and algorithm
 
-Let $M$ be the minimum processor count a clairvoyant schedule needs to meet all deadlines. A machine scheduler with competitive ratio $\rho(M)$ yields an energy scheduler with ratio at most $9\rho(M)+4$. The construction groups short jobs into time blocks about as long as the wake-up cost. Jobs whose windows contain a whole block can share a wake-up. Jobs with narrower windows use the machine scheduler locally. In the reverse direction, setting the wake-up price large compared with the horizon makes the number of processors woken dominate the energy bill.
+Let $M$ be the minimum processor count a clairvoyant schedule needs to meet all deadlines. A machine scheduler with competitive ratio $\rho(M)$ yields an energy scheduler with ratio at most $9\rho(M)+4$. The construction groups short jobs into time blocks about as long as the wake-up cost. Jobs whose windows contain a whole block can share a wake-up. Jobs with narrower windows use the machine scheduler locally. In the reverse direction, setting the wake-up price large compared with the horizon makes the number of processors woken dominate the energy bill. When the horizon is unknown, splitting a crossing job once gives a constructive machine ratio of $3(1+\varepsilon)C$ from an energy ratio $C$.
 
 Applying the machine-minimization bound of Im, Moseley, Pruhs and Stein gives a deterministic energy ratio of $O(1+\log\log(2+M))$, uniformly over job counts and wake-up prices. Whether a constant suffices for unrestricted arrivals remains open. [Proof (PDF)](papers/online.pdf) · [Machine-minimization paper](https://arxiv.org/abs/1708.09046)
 
