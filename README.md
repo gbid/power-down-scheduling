@@ -4,6 +4,8 @@ How much energy does it cost to meet every deadline when idle processors can be 
 
 A job has a release time, deadline, and integer processing requirement. It can pause or migrate between identical processors, but it can use only one processor in a slot. Processors start off. A powered processor costs one unit per slot and waking it costs an additional $q$. Online, the scheduler learns jobs at release and decides only the current slot. Its energy is compared with an optimal schedule that knows all arrivals.
 
+**Combined manuscript.** *Minimum-Energy Scheduling with Wake-Up Costs* presents the online equivalence, the slotted competitive algorithm, and the offline complexity proofs. [Read the paper (PDF)](manuscript/scheduling.pdf) · [Typst source and bibliography](manuscript/)
+
 ## Online equivalence and algorithm
 
 Let $M$ be the minimum processor count a clairvoyant schedule needs to meet all deadlines. A machine scheduler with competitive ratio $\rho(M)$ yields an energy scheduler with ratio at most $9\rho(M)+4$. The construction groups short jobs into time blocks about as long as the wake-up cost. Jobs whose windows contain a whole block can share a wake-up. Jobs with narrower windows use the machine scheduler locally. In the reverse direction, setting the wake-up price large compared with the horizon makes the number of processors woken dominate the energy bill.

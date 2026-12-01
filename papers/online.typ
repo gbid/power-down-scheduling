@@ -63,7 +63,7 @@ Enlarge $Q$ to $Q^+$, the union of all slot intervals in the finite horizon cont
 
 Inside any interval $W$, take the union of just the qualifying intervals contained in $W$. It contains every mark of $W$. If the union omits any slot of $W$, each maximal component has an adjacent slot outside the union in $W$. A component with strictly more than half marked slots could add that slot and still qualify, a contradiction. Hence $|Q^+ inter W| ≥ min(2|Q inter W|, |W|)$. Put $a=|Q inter W_j|$. If $2a≤|W_j|$ and $a>ell'_j$, then $a-ell'_j≤2a-ell_j$ since $ell_j-ell'_j≤ell'_j<a$. If $2a>|W_j|$, all of $W_j$ lies in $Q^+$ and the inflated demand is at most $|W_j|≤2p_j$. In both cases the inflated forced work on $Q$ is at most twice the original forced work on $Q^+$. The cut criterion now gives $12m$.
 
-*Machine scheduler with an upper estimate $m≥1$.* Set $M=12m$. Relative laxity means $ell_j/|W_j|$. Use EDF above relative laxity $1/4$ and the SJF bands of IMPS Lemmas 1–2 from $1/M$ up to $1/4$. Each band uses $O(m)$ processors. The number of bands is $O(1+log log(2+m))$. SJF uses original processing times as priorities. Fixed priorities until an arrival or completion ensure integer events.
+*Machine scheduler with an upper estimate $m≥1$.* Set $M=12m$. Relative laxity means $ell_j/|W_j|$. Use EDF at relative laxity at least $1/8$ and SJF bands between $1/M$ and $1/8$, following IMPS Lemmas 1–2. Each band uses $O(m)$ processors. The number of bands is $O(1+log log(2+m))$. SJF uses original processing times as priorities. Fixed priorities until an arrival or completion ensure integer events.
 
 For jobs of relative laxity at most $1/M$, take $K=128M$ in the checked proof. CMS will have $K-1$ permitted processors and one forbidden processor.
 
