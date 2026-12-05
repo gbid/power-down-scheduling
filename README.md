@@ -30,4 +30,4 @@ python3 checks/check_offline_subset_sum.py
 python3 checks/check_one_flexible.py
 ```
 
-The [online](papers/online.typ) and [offline](papers/offline.typ) notes include their Typst sources. The proofs and computational checks were developed with generative AI assistance.
+The [online](papers/online.typ) and [offline](papers/offline.typ) notes include their Typst sources.
