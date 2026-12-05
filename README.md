@@ -1,6 +1,6 @@
 # Scheduling with processor wake-up costs
 
-How much energy does it cost to meet every deadline when idle processors can be switched off? This repository gives two results for the slotted model studied in *Greedy Minimum-Energy Scheduling*. Online, energy minimization is equivalent to minimizing the number of processors, up to constant factors in the competitive ratio. Offline, computing the exact minimum energy is NP-hard even with two processors. [Original scheduling paper](https://doi.org/10.1007/s00224-025-10226-x)
+How much energy does it cost to meet every deadline when idle processors can be switched off? Irani, Shukla and Gupta studied this problem on one processor. This repository gives two results for its parallel-processor extension. Online, energy minimization is equivalent to minimizing the number of processors, up to constant factors in the competitive ratio. Offline, computing the exact minimum energy is NP-hard even with two processors. [Original single-processor paper](https://mesl.ucsd.edu/pubs/irani_soda03.pdf) · [Greedy Minimum-Energy Scheduling (PLTR)](https://doi.org/10.1007/s00224-025-10226-x)
 
 A job has a release time, deadline, and integer processing requirement. It can pause or migrate between identical processors, but it can use only one processor in a slot. Processors start off. A powered processor costs one unit per slot and waking it costs an additional $q$. Online, the scheduler learns jobs at release and decides only the current slot. Its energy is compared with an optimal schedule that knows all arrivals.
 
